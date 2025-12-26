@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* If you want to add comments, use this slash-asterisk style */
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Rest of your styles... */
